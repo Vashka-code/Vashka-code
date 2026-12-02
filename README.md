@@ -26,9 +26,9 @@ comprehensive understanding of end-to-end development processes.
 
 ## Experience
 
-### Upsilon --- Frontend Developer
+### Upsilon - Frontend Developer
 
-*March 2025 -- present, 1.5 years+*
+*March 2025 - present, 1.5 years+*
 
 **Technologies:** React, React Native, Next, Node, Typescript,
 Javascript, Node, Cognito, React Query, Material, Vite, Material UI,
@@ -47,9 +47,9 @@ Jest.
     and successfully delivered critical functionality under high
     ambiguity and undefined specifications.
 
-### Sam Solutions --- Frontend Developer
+### Sam Solutions - Frontend Developer
 
-*March 2022 -- March 2025, 3 years*
+*March 2022 - March 2025, 3 years*
 
 **Technologies:** React, Redux-toolkit, Typescript, Sass/Scss, Material,
 Jest, Webpack, Git, Postman, GraphQL, Flutter, Dart, Material.
@@ -68,9 +68,9 @@ Jest, Webpack, Git, Postman, GraphQL, Flutter, Dart, Material.
     team, despite working with new technologies and changing
     requirements.
 
-### SoftCorp --- Frontend Developer
+### SoftCorp-- Frontend Developer
 
-*November 2017 -- March 2022, 4 years and 4 months*
+*November 2017 - March 2022, 4 years and 4 months*
 
 **Technologies:** Vue 2/3, React, Redux, Composition API, Typescript,
 Javascript, Pinia, Scss, Webpack, Git, Vuex.
