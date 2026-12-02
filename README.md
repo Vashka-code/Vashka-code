@@ -2,7 +2,7 @@
 
 **Frontend Developer, 8+ years of experience**
 
-ivantrushkof@gmail.com · GMT+2 · LinkedIn
+ivantrushkof@gmail.com · GMT+2 · [LinkedIn}](https://www.linkedin.com/in/ivan-trushko/)
 
 Results-oriented Frontend Developer with 8+ years of commercial
 experience building modern web and mobile applications. Experienced in
