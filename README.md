@@ -68,7 +68,7 @@ Jest, Webpack, Git, Postman, GraphQL, Flutter, Dart, Material.
     team, despite working with new technologies and changing
     requirements.
 
-### SoftCorp-- Frontend Developer
+### SoftCorp - Frontend Developer
 
 *November 2017 - March 2022, 4 years and 4 months*
 
@@ -86,7 +86,7 @@ Javascript, Pinia, Scss, Webpack, Git, Vuex.
 
 ## Education
 
-**Belarusian State University (BSU)** --- Bachelor's Degree in Software
+**Belarusian State University (BSU)** - Bachelor's Degree in Software
 Engineering (Correspondence Education)
 
-*2017 -- 2022*
+*2017 - 2022*
